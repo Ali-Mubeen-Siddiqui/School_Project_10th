@@ -4,7 +4,7 @@ import java.util.Scanner;
 public class Palindrome{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
-        System.out.println("Enter a number to check if it is palindrome :");
+        System.out.println("Enter a number to check if it is a palindrome :");
         int n = sc.nextInt();
         int rev = 0,temp = n,digit = 0;
         while(temp > 0){
@@ -15,10 +15,10 @@ public class Palindrome{
         }
         if (rev == n){
             
-            System.out.println("The number is palindrome");
+            System.out.println("The number is a palindrome.");
         }
         else{
-            System.out.println("The number is not palindrome");
+            System.out.println("The number is not a palindrome.");
         }
         
         sc.close();
